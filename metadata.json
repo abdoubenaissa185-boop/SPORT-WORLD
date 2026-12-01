@@ -1,0 +1,8 @@
+{
+  "name": "SPORT WORLD",
+  "description": "Global sports news, live football scores, and in-depth coverage of Premier League, La Liga, Champions League, NFL, and international Rugby.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
